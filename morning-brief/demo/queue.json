@@ -1,0 +1,59 @@
+{
+  "refreshed_at": "2026-12-01T06:20:00-06:00",
+  "items": [
+    {
+      "id": "prep",
+      "title": "Prep for the Northline interview",
+      "category": "deadline",
+      "priority": "interviews",
+      "due": "2026-12-01",
+      "detail": "Review two project stories before 10 AM",
+      "status": "ready"
+    },
+    {
+      "id": "confirm",
+      "title": "Confirm the Harbor Labs interview",
+      "category": "deadline",
+      "priority": "interviews",
+      "due": "2026-12-02",
+      "detail": "",
+      "status": "ready"
+    },
+    {
+      "id": "apply",
+      "title": "Review the Meridian application",
+      "category": "application",
+      "priority": "nyc-job",
+      "due": "2026-12-02",
+      "detail": "",
+      "status": "ready"
+    },
+    {
+      "id": "outreach",
+      "title": "Approve recruiter outreach",
+      "category": "outreach",
+      "priority": "nyc-job",
+      "due": "2026-12-03",
+      "detail": "",
+      "status": "ready"
+    },
+    {
+      "id": "portfolio",
+      "title": "Update portfolio for NYC applications",
+      "category": "application",
+      "priority": "nyc-job",
+      "due": "2026-12-04",
+      "detail": "",
+      "status": "pending"
+    },
+    {
+      "id": "reschedule",
+      "title": "Choose a backup MCAT study slot",
+      "category": "deadline",
+      "priority": "mcat",
+      "due": "2026-12-05",
+      "detail": "",
+      "status": "ready"
+    }
+  ]
+}

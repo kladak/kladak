@@ -1,0 +1,29 @@
+{
+  "refreshed_at": "2026-12-01T06:20:00-06:00",
+  "items": [
+    {
+      "thread_id": "19",
+      "message_id": "<19@example.test>",
+      "subject": "Harbor Labs interview availability",
+      "sender": "Maya Chen <person@example.test>",
+      "at": "2026-11-30T17:19:00-06:00",
+      "direction": "in"
+    },
+    {
+      "thread_id": "17",
+      "message_id": "<17@example.test>",
+      "subject": "Mock interview on Wednesday?",
+      "sender": "Alex Reed <person@example.test>",
+      "at": "2026-11-30T17:17:00-06:00",
+      "direction": "in"
+    },
+    {
+      "thread_id": "15",
+      "message_id": "<15@example.test>",
+      "subject": "December MCAT study group",
+      "sender": "Leah Brooks <person@example.test>",
+      "at": "2026-11-30T17:15:00-06:00",
+      "direction": "in"
+    }
+  ]
+}
