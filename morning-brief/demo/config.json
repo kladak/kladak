@@ -1,0 +1,36 @@
+{
+  "timezone": "America/Chicago",
+  "demo_now": "2026-12-01T06:30:00-06:00",
+  "sources": [
+    {
+      "kind": "calendar",
+      "label": "Calendar",
+      "export": "calendar.json"
+    },
+    {
+      "kind": "mail",
+      "label": "Career",
+      "export": "career.json"
+    },
+    {
+      "kind": "mail",
+      "label": "Personal",
+      "export": "personal.json"
+    },
+    {
+      "kind": "queue",
+      "label": "Decision queue",
+      "export": "queue.json"
+    },
+    {
+      "kind": "holds",
+      "label": "Active holds",
+      "export": "holds.json"
+    },
+    {
+      "kind": "mcat",
+      "label": "MCAT plan",
+      "export": "mcat.json"
+    }
+  ]
+}
